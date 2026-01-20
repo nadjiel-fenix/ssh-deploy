@@ -17,5 +17,6 @@ jobs:
           username: ${{ secrets.USERNAME }}
           port: ${{ secrets.PORT }}
           key: ${{ secrets.KEY }}
+          use_insecure_cipher: true
           source: hello-world.txt
           target: /public_html/deploy-test/

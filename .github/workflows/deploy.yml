@@ -19,4 +19,4 @@ jobs:
           key: ${{ secrets.KEY }}
           use_insecure_cipher: true
           source: hello-world.txt
-          target: /public_html/deploy-test/
+          target: ~/public_html/deploy-test/
